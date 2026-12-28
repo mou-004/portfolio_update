@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Halima Akther Mou — Full Stack Developer and MERN stack developer in Bangladesh. Explore practical full-stack applications.">
+<title>Halima Akther Mou | MERN Stack Developer</title>
+<link rel="preload" as="image" href="assets/coastal-sunset.webp">
+<link rel="stylesheet" href="style.css">
+<script src="projects.js" defer></script>
+<script src="render-projects.js" defer></script>
+<script src="app.js" defer></script>
+<script src="project-explorer.js" defer></script>
+<script src="motion-plus.js" defer></script>
+<script src="cinematic-camera.js" defer></script>
+<script src="drive-motion.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#about">Skip to content</a>
+<div class="reading-progress" id="progress" aria-hidden="true"></div>
+<header class="header">
+  <a class="brand" href="#home" aria-label="Halima Akther Mou, home">MOU<span>.</span></a>
+  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a></nav>
+  <div class="header-actions"><button type="button" class="motion-toggle" id="pause-motion" aria-pressed="false"><span class="motion-icon" aria-hidden="true">Ⅱ</span><span class="motion-label">Pause motion</span></button><a class="contact-link" href="#contact">Contact ↗</a></div>
+</header>
+<div class="scene-cut" id="scene-cut" aria-hidden="true" hidden><div class="cut-world"></div><div class="cut-grade"></div><div class="cut-streak"></div><div class="cut-letterbox top"></div><div class="cut-letterbox bottom"></div><div class="cut-content"><span id="cut-role">Halima Akther Mou</span><strong id="cut-title"></strong></div></div>
+<main>
+<section class="hero" id="home" aria-labelledby="hero-title" data-scene="sunset">
+  <div class="cinematic-world" aria-hidden="true">
+    <div class="city-art"></div><div class="palm-art"></div><div class="horizon"></div><div class="hero-grade"></div>
+    <div class="lens-wash"></div><canvas id="atmosphere" aria-hidden="true"></canvas><div class="film-grain"></div>
+  </div>
+  <div class="hero-inner">
+    <p class="overline hero-role">MERN STACK <span> / BANGLADESH</span></p>
+    <h1 id="hero-title" tabindex="-1"><span class="title-mask"><span>HALIMA AKTHER</span></span><span class="title-mask"><span class="hero-accent">MOU.</span></span></h1>
+    <div class="hero-description"><h2 class="hero-profession">Full Stack Developer</h2><p>I build practical web applications with the MERN stack, from responsive interfaces to database-driven services.</p>
+    <div class="actions"><a class="btn primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a><a class="btn secondary" href="resume.html">View résumé <span aria-hidden="true">↗</span></a></div>
+    <div class="social"><a href="https://github.com/mou-004">GitHub ↗</a><a href="https://www.linkedin.com/in/halima-akthermou">LinkedIn ↗</a></div></div>
+  </div>
+  <div class="hero-foot"><a class="scroll-cue" href="#about"><span aria-hidden="true"></span>Scroll to explore ↓</a><div class="hero-film-controls"><div class="scene-switch" id="scene-switch" role="group" aria-label="City backdrop" hidden><button type="button" data-scene-choice="sunset" aria-pressed="true">Sunset</button><button type="button" data-scene-choice="night" aria-pressed="false">Night</button></div><button id="replay-motion" type="button">Replay intro ↻</button></div></div>
+  <div class="shutter top" aria-hidden="true"></div><div class="shutter bottom" aria-hidden="true"></div>
+</section>
+<section class="section about" id="about" aria-labelledby="about-title">
+<div class="chapter-seam seam-about" aria-hidden="true"><div class="seam-band"></div><div class="seam-light"></div></div>
+  <div class="section-inner"><div class="section-head scene"><p class="overline">ABOUT ME</p><h2 id="about-title" tabindex="-1">From idea to<br><em>application.</em></h2><div class="section-rule" aria-hidden="true"></div></div>
+  <div class="about-layout">
+    <div class="about-copy scene"><p class="lead">I’m a passionate Full Stack Developer focused on building modern, scalable, and user-friendly web applications that solve real-world problems.</p>
+    <p>My expertise lies in the MERN stack, including React.js, Node.js, Express.js, and MongoDB. With hands-on experience in REST API development, secure authentication, and responsive interfaces, I strive to create seamless digital experiences that combine functionality with thoughtful design.</p><p>I am committed to continuous learning, writing clean and maintainable code, and collaborating with teams to transform innovative ideas into meaningful digital solutions.</p><a class="text-link" href="#projects">See my work ↗</a></div>
+    <div class="stats scene"><article class="metric"><strong id="project-count">04</strong><span>Featured projects</span></article><article class="metric"><strong>MERN</strong><span>Core technology stack</span></article><article class="metric"><strong>2028</strong><span>Expected graduation</span></article></div>
+  </div></div>
+</section>
+<section class="section work" id="projects" aria-labelledby="projects-title">
+
+  <div class="section-inner"><div class="section-head scene"><p class="overline">SELECTED WORK</p><h2 id="projects-title" tabindex="-1">Built for <em>real needs.</em></h2><div class="section-rule" aria-hidden="true"></div><p class="section-description">Explore my practical full-stack applications, built to address real-world needs.</p></div>
+  <div class="project-explorer-tools" id="explorer-tools" hidden>
+    <div class="explorer-search"><label for="project-search">Find a project</label><div class="search-field"><span class="search-icon" aria-hidden="true"></span><input id="project-search" type="search" placeholder="Search name, technology or feature" autocomplete="off"><button type="button" id="clear-project-search" aria-label="Clear search">×</button></div></div>
+    <div class="explorer-filter"><label for="project-category">Category</label><select id="project-category"><option value="">All categories</option></select></div>
+    <p class="explorer-count" id="explorer-count" role="status" aria-live="polite"></p>
+  </div>
+  <div class="project-grid" id="project-grid">
+  <article class="project scene">
+ <button class="project-shot" type="button" aria-label="Enlarge MediCare Connect screenshot"><img src="assets/medical.webp" alt="MediCare Connect application screenshot" loading="lazy" width="1920" height="890"><span class="shot-label">View screenshot ↗</span></button>
+ <div class="project-info"><p class="category">Healthcare services</p><h3>MediCare Connect</h3><p class="description">A medical service platform with responsive healthcare interfaces and frontend-to-backend integration for database-driven workflows.</p>
+ <ul class="tags" aria-label="Technologies"><li>React.js</li><li>JavaScript</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li></ul><a class="project-link" href="https://medical-client-4uhl.onrender.com" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a></div></article>
+<article class="project scene">
+ <button class="project-shot" type="button" aria-label="Enlarge Khamari screenshot"><img src="assets/khamari.webp" alt="Khamari application screenshot" loading="lazy" width="1920" height="890"><span class="shot-label">View screenshot ↗</span></button>
+ <div class="project-info"><p class="category">Agricultural e-commerce</p><h3>Khamari</h3><p class="description">A digital shopping platform connecting farmers with buyers through user-friendly agricultural product workflows.</p>
+ <ul class="tags" aria-label="Technologies"><li>React.js</li><li>JavaScript</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li></ul><a class="project-link" href="https://khamariclient.onrender.com" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a></div></article>
+<article class="project scene">
+ <button class="project-shot" type="button" aria-label="Enlarge NEUB CSE Management System screenshot"><img src="assets/neub.webp" alt="NEUB CSE Management System application screenshot" loading="lazy" width="1920" height="890"><span class="shot-label">View screenshot ↗</span></button>
+ <div class="project-info"><p class="category">Academic management</p><h3>NEUB CSE Management System</h3><p class="description">A web-based academic management application with role-based access, dashboards and academic information features.</p>
+ <ul class="tags" aria-label="Technologies"><li>React.js</li><li>JavaScript</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li></ul><a class="project-link" href="https://neub-cse-management.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a></div></article>
+<article class="project scene">
+ <button class="project-shot" type="button" aria-label="Enlarge StudyNook screenshot"><img src="assets/study.webp" alt="StudyNook application screenshot" loading="lazy" width="1920" height="890"><span class="shot-label">View screenshot ↗</span></button>
+ <div class="project-info"><p class="category">Library booking</p><h3>StudyNook</h3><p class="description">A responsive study-room booking system designed to simplify library room reservations.</p>
+ <ul class="tags" aria-label="Technologies"><li>React.js</li><li>JavaScript</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li></ul><a class="project-link" href="https://studynook-client-2-7ccc.onrender.com" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a></div></article>
+  </div><div id="explorer-empty" class="explorer-empty" hidden><h3>No matching projects</h3><p>Try a different search or category.</p><button class="btn secondary" type="button" id="reset-project-filter">Reset filters</button></div></div>
+</section>
+<section class="section toolkit" id="skills" aria-labelledby="skills-title">
+<div class="chapter-seam seam-skills" aria-hidden="true"><div class="seam-band"></div><div class="seam-light"></div></div>
+  <div class="section-inner"><div class="section-head scene"><p class="overline">TECHNICAL TOOLKIT</p><h2 id="skills-title" tabindex="-1">The stack <em>behind the work.</em></h2><div class="section-rule" aria-hidden="true"></div></div>
+  <div class="stack-strip scene" aria-label="Core MERN stack"><span>MongoDB</span><b aria-hidden="true">→</b><span>Express.js</span><b aria-hidden="true">→</b><span>React.js</span><b aria-hidden="true">→</b><span>Node.js</span></div>
+  <div class="skill-grid"><article class="skill-card scene"><h3>Frontend</h3><ul class="tags"><li style="--n:0">React.js</li><li style="--n:1">React Router</li><li style="--n:2">JavaScript (ES6+)</li><li style="--n:3">HTML5</li><li style="--n:4">CSS3</li><li style="--n:5">Tailwind CSS</li><li style="--n:6">DaisyUI</li><li style="--n:7">DOM manipulation</li><li style="--n:8">Responsive design</li></ul></article>
+<article class="skill-card scene"><h3>Backend</h3><ul class="tags"><li style="--n:0">Node.js</li><li style="--n:1">Express.js</li><li style="--n:2">REST APIs</li><li style="--n:3">JWT authentication</li><li style="--n:4">API integration</li></ul></article>
+<article class="skill-card scene"><h3>Database &amp; services</h3><ul class="tags"><li style="--n:0">MongoDB</li><li style="--n:1">Firebase</li></ul></article>
+<article class="skill-card scene"><h3>Deployment</h3><ul class="tags"><li style="--n:0">Render</li><li style="--n:1">Netlify</li><li style="--n:2">Vercel</li></ul></article>
+<article class="skill-card scene"><h3>Development tools</h3><ul class="tags"><li style="--n:0">Git</li><li style="--n:1">GitHub</li></ul></article>
+<article class="skill-card scene"><h3>Professional skills</h3><ul class="tags"><li style="--n:0">Communication</li><li style="--n:1">Teamwork</li><li style="--n:2">Project management</li><li style="--n:3">Time management</li></ul></article></div></div>
+</section>
+<section class="section education" id="education" aria-labelledby="education-title">
+<div class="chapter-seam seam-education" aria-hidden="true"><div class="seam-band"></div><div class="seam-light"></div></div>
+  <div class="section-inner"><div class="section-head scene"><p class="overline">EDUCATION</p><h2 id="education-title" tabindex="-1">My <em>journey.</em></h2><div class="section-rule" aria-hidden="true"></div></div>
+  <div class="timeline">
+  <article class="timeline-row scene"><div class="timeline-marker" aria-hidden="true"></div><p class="qualification">CURRENT DEGREE · EXPECTED 2028</p><div><h3>B.Sc. in Computer Science and Engineering</h3><p>North East University Bangladesh</p></div></article>
+  <article class="timeline-row scene"><div class="timeline-marker" aria-hidden="true"></div><p class="qualification">HIGHER SECONDARY · GPA 4.50</p><div><h3>Women's Model College</h3></div></article>
+  <article class="timeline-row scene"><div class="timeline-marker" aria-hidden="true"></div><p class="qualification">SECONDARY · GPA 4.67</p><div><h3>Cadet College Campus</h3></div></article>
+  </div><div class="languages scene"><span>Languages</span> Bengali <span class="dot">·</span> English</div></div>
+</section>
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+<div class="chapter-seam seam-contact" aria-hidden="true"><div class="seam-band"></div><div class="seam-light"></div></div>
+  <div class="contact-world" aria-hidden="true"><div class="contact-city"></div><div class="contact-light"></div></div>
+  <div class="section-inner"><div class="section-head scene"><p class="overline">CONTACT</p><h2 id="contact-title" tabindex="-1">Let's build<br><em>something.</em></h2><div class="section-rule" aria-hidden="true"></div></div>
+  <div class="contact-content scene"><p>Interested in collaborating or discussing a developer opportunity?</p><a class="email-link" href="mailto:halimaakthermou004@gmail.com">halimaakthermou004@gmail.com <span>↗</span></a><div class="actions"><a class="btn primary" href="mailto:halimaakthermou004@gmail.com">Send email ↗</a><button type="button" class="btn secondary" id="copy-email">Copy email</button><a class="btn secondary" href="resume.html">View résumé ↗</a></div><p class="copy-status" id="copy-status" aria-live="polite"></p><div class="social"><a href="https://github.com/mou-004">GitHub ↗</a><a href="https://www.linkedin.com/in/halima-akthermou">LinkedIn ↗</a></div></div></div>
+</section>
+</main>
+<footer><span>© Halima Akther Mou · Developer portfolio</span><a href="#home">Back to top ↑</a></footer>
+<div class="route-world" id="route-world" aria-hidden="true">
+  <canvas id="route-road"></canvas>
+  <div id="route-car" class="route-car">
+    <span class="route-headlight"></span><span class="route-brake"></span>
+    <img src="assets/crimson-car.webp" alt="" draggable="false">
+  </div>
+</div>
+<dialog id="project-preview" aria-labelledby="preview-title">
+<div class="dialog-inner">
+<div class="dialog-heading"><div><p class="category" id="preview-category"></p><h2 id="preview-title">Project details</h2></div><div class="dialog-controls"><button type="button" class="gallery-arrow" id="previous-project" aria-label="Previous project">←</button><button type="button" class="gallery-arrow" id="next-project" aria-label="Next project">→</button><button type="button" class="dialog-close" aria-label="Close project details">×</button></div></div>
+<img id="preview-image" alt=""><p id="preview-description"></p>
+<div class="case-study-info"><section id="preview-highlights-panel" hidden><h3>Key features and contributions</h3><ul id="preview-highlights"></ul></section><section id="preview-tech-panel"><h3>Technologies</h3><ul class="tags" id="preview-technologies"></ul></section></div>
+<div class="actions preview-actions"><a class="btn primary" id="preview-demo" target="_blank" rel="noopener noreferrer" hidden>Open live demo ↗</a><a class="btn secondary" id="preview-repo" target="_blank" rel="noopener noreferrer" hidden>GitHub ↗</a></div>
+</div></dialog>
+</body>
+</html>

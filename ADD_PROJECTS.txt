@@ -1,0 +1,14 @@
+ADD OR EDIT PROJECTS WITHOUT CODE
+1. Open editor.html (or use Add / manage projects from the local portfolio).
+2. Enter name, category (Gaming, Landing Page, etc.), description, technologies,
+   demo/GitHub links and a screenshot. Optional: highlights and resume summary.
+3. Click Add project. Use Edit/Remove in the list if necessary.
+4. Click Download projects.js. Replace the existing projects.js in the extracted
+   mou-portfolio folder with the downloaded file. Alternatively use Save directly
+   if supported by your browser and select the existing projects.js.
+5. Reload index.html and resume.html. All cards, counts and categories update.
+The new screenshot is embedded in the exported file, so no manual image copying
+is needed. New categories can be created via Custom category.
+The editor is a local file generator, not a server admin system. Re-upload the
+updated portfolio folder if your site is published online. The admin link only
+appears in file:// and localhost previews; public visitors see the regular site.

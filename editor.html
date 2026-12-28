@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Project Studio | Halima Akther Mou</title><link rel="stylesheet" href="style.css"><script src="projects.js" defer></script><script src="project-editor.js" defer></script>
+<style>
+body{background:radial-gradient(ellipse at top right,#4e275e,#18102e 65%);min-height:100vh}.studio{width:min(1120px,calc(100% - 36px));margin:0 auto;padding:36px 0 66px}.studio-header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:30px}.studio h1{font:700 clamp(44px,7vw,84px)/.95 Barlow,Impact,sans-serif;color:#ffe3c9;margin:12px 0}.studio .intro{max-width:720px;color:var(--muted)}.studio-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;margin-top:30px;align-items:start}.editor-panel{border:1px solid #ffb8df32;border-radius:10px;padding:22px;background:#251738e8}.editor-panel h2{font-size:23px;margin-bottom:16px}.editor-form{display:grid;gap:15px}.editor-form label{display:grid;gap:6px;color:#ffe5ef;font-size:13px;font-weight:600}.studio input,.studio textarea,.studio select{font:inherit;font-size:14px;color:#fff5ef;background:#170f29;border:1px solid #cdaedd45;border-radius:5px;padding:10px;min-width:0;width:100%}.studio textarea{resize:vertical;min-height:90px}.editor-form small{font-size:11px;color:var(--muted);font-weight:400}.editor-actions{display:flex;gap:8px;flex-wrap:wrap}.project-list{display:grid;gap:10px;margin-bottom:20px}.project-row{display:grid;grid-template-columns:72px 1fr;gap:11px;border:1px solid #ffffff22;padding:9px;border-radius:5px;background:#37234b}.project-row img{width:72px;height:56px;object-fit:cover;border-radius:3px}.project-row h3{font-size:15px;margin:4px 0}.project-row p{font-size:11px;color:var(--peach)}.row-actions{grid-column:2;display:flex;gap:7px}.row-actions button,.studio .small-btn{border:1px solid #ffb6d053;color:#ffd8b3;background:#1b112d;padding:5px 9px;border-radius:4px;font-size:11px}.row-actions button:hover{background:#ffbbd3;color:#20132d}.studio-status{display:block;min-height:1.3em;color:#ffcb8a;font-size:13px;margin:10px 0}.current-image{max-width:240px;max-height:150px;object-fit:contain;border:1px solid var(--line);border-radius:5px}.studio-note{font-size:12px;color:var(--muted);margin:10px 0}.studio [hidden]{display:none!important}@media(max-width:700px){.studio-grid{grid-template-columns:1fr}.editor-panel{padding:16px}}
+</style></head>
+<body><main class="studio"><div class="studio-header"><a class="brand" href="index.html">MOU<span>.</span></a><a class="btn secondary" href="index.html">Back to portfolio ↗</a></div>
+<p class="overline">PROJECT MANAGEMENT</p><h1>Project Studio</h1><p class="intro">Add, update or organize your projects without editing code. When you're ready, save the updated project list into your portfolio folder.</p>
+<div class="studio-grid">
+<section class="editor-panel"><h2 id="form-title">Add a project</h2><form id="editor-form" class="editor-form">
+<label>Project name <input id="p-name" required maxlength="100" placeholder="e.g. My game"></label>
+<label>Category <select id="p-category" required></select></label>
+<label id="custom-group" hidden>New category <input id="p-custom" maxlength="60" placeholder="Enter a category"></label>
+<label>Description <textarea id="p-description" required maxlength="1000" placeholder="What does your project do?"></textarea></label>
+<label>Technologies <input id="p-tech" placeholder="React, JavaScript, CSS"><small>Separate technologies with commas.</small></label>
+<label>Screenshot <input type="file" id="p-file" accept="image/png,image/jpeg,image/webp,image/gif"><small>Choose a screenshot (PNG, JPEG, WebP or GIF; max 15 MB). It will be embedded automatically.</small></label>
+<img id="p-preview" class="current-image" alt="Selected project screenshot" hidden>
+<label>Live demo URL <input id="p-live" type="url" placeholder="https://..."></label>
+<label>GitHub URL <input id="p-github" type="url" placeholder="https://..."></label>
+<label>Key features (optional) <textarea id="p-highlights" placeholder="One feature per line"></textarea></label>
+<label>Résumé description (optional) <input id="p-resume" maxlength="240" placeholder="Short summary for your résumé"></label>
+<div class="editor-actions"><button type="submit" class="btn primary" id="apply-project">Add project</button><button type="button" class="btn secondary" id="clear-editor">Clear form</button></div>
+<p id="form-status" class="studio-status" aria-live="polite"></p>
+</form></section>
+<section class="editor-panel"><h2>Your projects <span id="studio-count"></span></h2><div id="studio-list" class="project-list"></div>
+<div class="editor-actions"><button type="button" class="btn primary" id="download-projects">Download projects.js</button><button type="button" class="btn secondary" id="save-projects" hidden>Save directly</button></div>
+<p class="studio-note">Download and replace the existing <strong>projects.js</strong> inside your extracted portfolio folder. Then reload index.html. On supported browsers, Save directly lets you select the same file yourself.</p><p id="export-status" class="studio-status" aria-live="polite"></p><p class="studio-note">Changes are local until you export the file. This editor does not publish anything or change your live website automatically.</p>
+</section></div></main></body></html>
